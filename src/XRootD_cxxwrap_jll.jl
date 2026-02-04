@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("XRootD_cxxwrap")
-JLLWrappers.@generate_main_file("XRootD_cxxwrap", UUID("bb14ce0c-f071-543a-8ca1-cd3dc3e29ed0"))
+JLLWrappers.@generate_main_file("XRootD_cxxwrap", Base.UUID("bb14ce0c-f071-543a-8ca1-cd3dc3e29ed0"))
 end  # module XRootD_cxxwrap_jll
