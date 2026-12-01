@@ -1,332 +1,405 @@
 [[XRootD_cxxwrap]]
 arch = "aarch64"
-git-tree-sha1 = "91accc0163fe0c2a0f5225ce3836a8e9242491c5"
+git-tree-sha1 = "b34d5e762f77af571e62adfb0c64b1d31048137f"
 julia_version = "1.10.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "e3f2e0feb41d2dc9a632677050859ba1c3ff9194813cd64c71d86004b6a78301"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "ae3249bffcd31f211f552ad03fd0e4ef64560a3b1efa6cc256cdc69f74d9b734"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "aarch64"
-git-tree-sha1 = "bc05f7e2c0f37cf9f916021ca6b0b8866a27098c"
+git-tree-sha1 = "d33d53d901a4f5410f34929dc5fce27510fead5c"
 julia_version = "1.11.1"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "3df04649dbf3a548f509d51fb688e1e49f08ef6d453bdde8367331efeaac852b"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "30f6171399acad2664f382920f615c778e9f154c79c6a2812b609047fbd7e0db"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "aarch64"
-git-tree-sha1 = "60dc58314f101ea725c3ae94781c3f7a14d0cfce"
+git-tree-sha1 = "ee73cc445a24bac680b2f131ec8c9bee064d77b4"
 julia_version = "1.12.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "9e2a5ccb035f58a7fc5e9b5d909f5433013fe12ee8c9175f6a50b870288b6660"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "3a647b2e032db9159d770f4a7b179df1dd5018491a106a0cb5c0edf22c7bf27b"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "aarch64"
-git-tree-sha1 = "f6ca56e9ca53e55f33def3445bd54073750962c0"
+git-tree-sha1 = "fe12ce968f399b3063f56c602056888435f6e8d7"
 julia_version = "1.13.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "64284ad39fdb6a7e96cfedf9d88b735af986e3909feb9812f3df9e72f6cfd690"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "d418500ea30526d218b0638004f8e72a7b05d08d02f4e9693fa17c91120bc31f"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "aarch64"
-git-tree-sha1 = "b40fc4441601452241f5dd9a57483a6ff852ede4"
+git-tree-sha1 = "27e99736363abc59b2ffa2aabd6d0d15f4ddaba0"
 julia_version = "1.14.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "2a8643e6922a88b5f04051a0d2463c17b44330c580eb28083380998b86dc0eff"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "8ba6f8537870ea9d401bfb868bf30eb977fa66919e6779e50d8fa45d1a4913b9"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "aarch64"
+git-tree-sha1 = "5cfdef4c2e40cea05511a17cc7a37f8aed506cea"
+julia_version = "1.15.0"
+os = "macos"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "0ca83bb5b75c40f6666dc9720ae5e5937de5db0de8d898db33dcdfc27f37ffff"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a37f8dadccd80e757b80beeb4abbb98bca1d018b"
-julia_version = "1.10.0"
-libc = "glibc"
-os = "linux"
-
-    [[XRootD_cxxwrap.download]]
-    sha256 = "a118cb1109e3ac4ad06d5d54dbc43cb209302aab6115fc78f1f92541ec9e4f26"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
-[[XRootD_cxxwrap]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "cb1421af1c4773fc687cf4f1bba508d02841cec3"
-julia_version = "1.11.1"
-libc = "glibc"
-os = "linux"
-
-    [[XRootD_cxxwrap.download]]
-    sha256 = "eb8493e6b813a8534215098edb2071a8ee9668d14da6828514b90b9bcf66f98b"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
-[[XRootD_cxxwrap]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "dce60e38edc4fa2b678fb5009730b664c5e7e830"
-julia_version = "1.12.0"
-libc = "glibc"
-os = "linux"
-
-    [[XRootD_cxxwrap.download]]
-    sha256 = "94c975c3d151251062af2533eac23de8a317b2bb0f578973a38b5de37be7f44a"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
-[[XRootD_cxxwrap]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "40bbd9195715755d4091950f9472f14192e80596"
-julia_version = "1.13.0"
-libc = "glibc"
-os = "linux"
-
-    [[XRootD_cxxwrap.download]]
-    sha256 = "487ef3be7c5a5a236b366db55d7f00ec885df33018bc77f74b4a63f2cb07473e"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
-[[XRootD_cxxwrap]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "bcd968bd7d103117a9d52721604b7b0acf7e8191"
-julia_version = "1.14.0"
-libc = "glibc"
-os = "linux"
-
-    [[XRootD_cxxwrap.download]]
-    sha256 = "6a88fad83ca2fa250a324d878632e37b6246a0474d914eb06014911571590097"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
-[[XRootD_cxxwrap]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "58cfcfb1235d3a507220f7718fbda93f1d926d7b"
+git-tree-sha1 = "a3f163ef60a027047b88e64dec2aa046576a2cc1"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "106f2dbbad639c29a5c05cf04aaa98540e64c4b184a0af19180edce401e1eb85"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "21b11b829ff5916b8659bfbbfc2125917ae7c0b09c5a49d86a83adcf222eec03"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "i686"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c227298620e3cc2b69f9c73df02a13ea094946cf"
+git-tree-sha1 = "0ac748f4d0ebc42ccbc73604a7a9ec0f10d5f77d"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "ac5f9601b3a9f61828eaada5eaf2eb05c7f0a5317ad57a765249fa25b43cc2fc"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "f6042d97e07cf4aada08bde79a4019272faf4f4481b57aa1f0ad9df1f6313a16"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "i686"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a1615c6309d5501a56faa8589e2553d3d876e9cd"
+git-tree-sha1 = "864bb0ef810f02211af5be735a8b55d463b6dce0"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "f62cd98cddf432f114bd818a2739574d91c8cc345a3069dba275c2b75fc6adb6"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "914a3309a2edb03fff86965e449c98a5e85e8efa5d3e3fa3e1207002df0e88a9"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "i686"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "aa76ec1a054604ac4a0c55c481e5c4e0caa57eef"
+git-tree-sha1 = "5e244eccdb39e53bdd6f7916027b30928d1d79ae"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "e790db1cbe8b11c3d269b42a4402e1b8d71f2b299659022fa1d569f1bb4e83f6"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "43a653b4ca30d45195c85a1d9f37b4f7c440094e5b6981375b0f9e9db3c48db2"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "i686"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7340774697d86f12a8978f90d8f7ee9ecb66bc86"
+git-tree-sha1 = "4f04981cb5b10137d2d01d7a44adf9610db4f252"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "9d7f93d91930b05a174bba8210f4653b136536e68ca734f71b5cd45d8298225b"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "73dc5a324584c5ddeef91b623c1d6aa3a21473263c2c4cd0205cf1c83f4178ec"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "powerpc64le"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "50c3e80fb68aa196fa33d8c8fad1e859764523a0"
+git-tree-sha1 = "0aacf913b7443d538d2bf225e8b1a877bdd761e1"
+julia_version = "1.15.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "c38f6824179b230b50b22cdde848cc051e1b42c4a678e863a9d2e30e1e87bedd"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.aarch64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "28ca8e1fe293afd332af03f1e914ce7125778fb0"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "1e905242b56356fe4b451a71e4d1cf0342aad38a93a80c6a47fe5a29039c265a"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "1a61990ea0872d850bfa748d00ddef6e0381f35ee6bb71882e8f1c68becde39d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "powerpc64le"
+arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1b8aa4cbfa480d165ebb13b0c7bf3c3216e680da"
+git-tree-sha1 = "b076fbcc371b13c02ea4e4844ee9ccd43aff1a45"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "d1f9ba68cf0270c3d2bc5cb8a70bbecc376eb8f14340fe0ae4e3b6366175b838"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "ec777332dfede430433d6a89aa8eca63ae7e538a662798b52824c731d7887bcb"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "powerpc64le"
+arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a226a9a1d16de63f41f1c3be75d24dc56af2ddc0"
+git-tree-sha1 = "26042aaaf8afa86407345a5ad4213ba65185e92d"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "aa1952176099f0864bc2f5085601ffdf0ddc3be4a304f6c89527991613a8d7b5"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "e10f016520065bac92cd88a4ca090b0593790e2dd93dea7fc3510250f38c7dec"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "powerpc64le"
+arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d97e251ecdc5ced334cd4a0448e0b3ba3da99b59"
+git-tree-sha1 = "0db0a3c1b5fe8477fc6f962073020db5d474b5d9"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "a5da438749fb09ad08e02a7fa1f774e4c5d0550c261e7e293819fef415db2a88"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "e37ac1b86b4db737cc6055a0f125ae112d0961aa3bb84e2481516b697455c5a7"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
-arch = "powerpc64le"
+arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1162ad0af6b63cde9b7acd5b2f45ef137fe7bc4a"
+git-tree-sha1 = "005ab75cb157bbb5abf15c9e0cf6550ebe11c2c7"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "3ddee1e46ba730dd656bcecb94313fe9ff43cc23a6395a4d71b2a2bb9a60da11"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "1d9b789f7fb79430e28c0e47b168e401aeed1ffc88b587ec0c7c679df86c2399"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f5d7d89b503a0d0b087a32161bb79e3e57f2b07f"
+julia_version = "1.15.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "d4e0efab7bf2f03d05d0d5e0da3b25ca7585588865dc92aacf3f81e60ba31166"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.i686-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "70cb2963d71d6a2ed7870ebfb3556a6af4410b5d"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "006f767128a6e3d6a465321b3b9d77b28cd30ea93386132ab155c145de1b1e57"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ecf0dfe42230334b554ef1ebd8b46384131b7baf"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "f66a46fae780a1272f6b82b666a3046763b4ebe7e50dac8801b8346ed385630d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7de74a9c4d4d10011f9a91d941cbfc8c82f11edf"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "5032eb75279525d67ef9e7169f72e3479fd91bef75d08b15e49494be6724963e"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0e0fc08588cd421114f74d2b598364927df70d43"
+julia_version = "1.13.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "a33b7d1d43d1483c6bf2affe3922af31a71569e5ca88a63a975e7739aa8201d4"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "33e698f541d7bb8b76169fa8e3e9afe1688ca63b"
+julia_version = "1.14.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "855a2c9e1af3981d66376bb14c6850a261ef71c68ae6040ad17cc3bb90024561"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "57a4d9925cdcf30a211ce3045ff5e8e69cc1025f"
+julia_version = "1.15.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "d44e1c90457bf0bf5c5af8729ac4ccd0bf9df7cf58520b964d77497933f4d35f"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.powerpc64le-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cada437944b789c4ec1679947a2da53e0d27ffbd"
+git-tree-sha1 = "63917c197fadaf0ed8ebbc7a6e8a0a3f1349cd06"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "8dfbd7590a132a2d4dbd1bee7a93609dd7cf7a8f841ce06af763f1a147dc2dd8"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "f3a3e61b232addc8b7f5f6d4ba7b84a9479a7db8fb25b9dff414de8ca5480d86"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "88907dbf21cdb37456386ed2d5a6f23fe162815b"
+git-tree-sha1 = "83963eb7bd325d4a626fd6428c072e23d986a666"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "1dcba044c9a09d840ddb89c5873afe99ae9745f5279aa757bee1113681c252ba"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "fe2202716696240fc76a7c8089de62f1de98fb51472becad76289e37d75e970d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "52bd48ee6d96fabfb012eabd53acefcdbb1650e1"
+julia_version = "1.15.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "caedca93ba06ea1a4ba9eb025fa2e639366a63e5c25bf4baace9ff37280238a1"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.riscv64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
-git-tree-sha1 = "a420d0c559c43b8e9c0d07fd06468ae1deb2c609"
+git-tree-sha1 = "0af736849db90c352f6bcca7172c3f925f91f859"
 julia_version = "1.10.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "1bbbc2dd0ad65a7c56a5830472e4b9e32292f680ebc3ba16df8a111d91c368b9"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "b83ecf76b61605f4728aba0d96afc3e13738366613921d5d48e7f4d14304975f"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
-git-tree-sha1 = "5b50b7bdc7c999db6c0449160ff6f8cec638aecc"
+git-tree-sha1 = "db2518f2b2664b85e9bf472806753850f2a65c67"
 julia_version = "1.11.1"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "f4215454f55d0aa1e1a3ad1de9e96b2cecc634af2691e51c68d1cbdcbad9a46d"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "382f62022d0d8da43596e3b548bd76a875067e32630916668587dfc34772a33a"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
-git-tree-sha1 = "a504a8ea27d4b90c2bacf6ad15bfa16e41fcd924"
+git-tree-sha1 = "63d03c254051830b65e5e49cae19ed635eec0060"
 julia_version = "1.12.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "aeddc0a5419f04762627493959953b1bd657887f5376dcfb62ddb58a84a0aa12"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "1dbc335ac36b3a26241faa285a12f0860457ff8eaa2265e57ba77a88306d2b8d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
-git-tree-sha1 = "c5c90e334125d2a95f244d3b91aa0868a1b00588"
+git-tree-sha1 = "9ea6b6660411fe4b5e7e919be350bfec592bc4bc"
 julia_version = "1.13.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "a474e864e39b7b4e13f0100fa8931e4e9e48f1dacafbce11169992756885a6a7"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "115acfd9995d0462fb130bd2c617f4f0e1cbf2928a241b016ea24990c3548291"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
-git-tree-sha1 = "e1eabd2f2964827ebdd8cfd598101b4fab92f25e"
+git-tree-sha1 = "67b7c58862383ee07ea27a184d81adc4697e00bb"
 julia_version = "1.14.0"
 os = "macos"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "ca27ffe58f5b7b02006e42d3426ee2ef1f0ed0c6243957bc37a316ee6ada0a2b"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "29a42bf764d625a69f03c505f5144683a16d224e6a1a06421af467ff0f11008d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "x86_64"
+git-tree-sha1 = "cd1098e7dc6efaf5be608df43930992664679b5a"
+julia_version = "1.15.0"
+os = "macos"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "7f0794e3cf112bd910c66ec0ee26c760958b30e3f7453edf7067d2c089399f23"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ee18e52e8dcf9dc4d2c83b25302f83abc76c603c"
+git-tree-sha1 = "ff605d05a166dccef48c8a34cfab403758d0f756"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "8b48ab306c7444e9167e7b03e21d9a777f5567e571fc1ccc9cc07a505a95fa87"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "6ab2cb4a5fc92777be6c2b7c4fc55b503827d1d145e79e82ff87c14ea738a653"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cb4c3611d0d72aeee11305052beead5becb7bf40"
+git-tree-sha1 = "61abfb8d64d5bd45ef07e1e523e07e6d9c0a7780"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "a7fad7c18d53a200c9c7e3d2466bded64432c024f8272a502d3a481c4ddae6f3"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "e8998af6995bd0fa4480ec46f3a31c20a6dbacb3d1b043be83848107f8066688"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "42cf2d74bdd1fbca2efa7889177317aed9a5a9e2"
+git-tree-sha1 = "722e9ae6c30135a03f192bdedc94961d05a10fde"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "18a9d1e2bc436b322026154812465e686f12dd9d1d2c161892a07691d49b2cb0"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "83f4af48befd25529bb5f9617c772a1845aa9c5ae40b66d2704fad19d037dc6d"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0d2b630bd45713c1b2717b044cce8cc26d69e41c"
+git-tree-sha1 = "09fdd16f610106bf9efa534b346dacdc4c4e9678"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "4996bff82cdb0b328dd416b110ebddc870d5cb4d71b730ca856b8451537f5147"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "05b048cd8aff537416d1857e53db6566ff729c22f0a7d621cfbdf7c0b9e97dee"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[XRootD_cxxwrap]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b80e80092713b739a318ef7a214c82209680c34f"
+git-tree-sha1 = "eb81c85b8aaa9c38e5b59f64ee13ea0a04ccfadf"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[XRootD_cxxwrap.download]]
-    sha256 = "8ef61a04be5340a74700909cf03df6c94be09b427a5d882b15b442454ecf86ad"
-    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.1+0/XRootD_cxxwrap.v0.3.1.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "9c3437cf8920d203d70759decd7536c899e3289f6911ec032f514dadbc47c7e6"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+[[XRootD_cxxwrap]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "df9c35927df26983f64adb790035aa4537d9af81"
+julia_version = "1.15.0"
+libc = "glibc"
+os = "linux"
+
+    [[XRootD_cxxwrap.download]]
+    sha256 = "8efc37a2b84a3e50a13de2ee6b8e81155407e21eaa2361db8c1f0988c35e64dd"
+    url = "https://github.com/JuliaBinaryWrappers/XRootD_cxxwrap_jll.jl/releases/download/XRootD_cxxwrap-v0.3.2+0/XRootD_cxxwrap.v0.3.2.x86_64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
